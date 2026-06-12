@@ -17,7 +17,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@v4
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
-          role-sessions-name: GitHubActions-Test
+          role-session-name: GitHubActions-Test
           aws-region: us-east-1
 
       - name: Test AWS acess
